@@ -6,6 +6,6 @@ people can playing around and event "earn some dTH" or event maybe some other to
 
 # Goal
 1. Attaching a best moment picture to earn some dTH
-2. Bridge beetween devETH to BSC Network
+2. Bridge beetween devETH to BSC Network to issuing a token (sending/recieves)
 3. Earn interest by deposite token
 4. swap one to other token.
